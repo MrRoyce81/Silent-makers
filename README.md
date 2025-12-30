@@ -9,6 +9,8 @@ An automated AI agent that generates beautiful perfume advertisements and posts 
 - 📱 Automatic posting to Instagram
 - ⚙️ Configurable perfume details and brand information
 - 🔄 Customizable posting schedule
+- 🌐 Mobile-friendly web interface (Streamlit)
+- 📲 Run locally on Android devices
 
 ## Prerequisites
 
@@ -83,11 +85,35 @@ python main.py --perfume-name "Rose Elegance" --description "A romantic blend of
 python main.py --variations 3
 ```
 
+### Run Web Interface (Mobile-Friendly)
+
+```bash
+streamlit run streamlit_app.py
+```
+
+### Android Setup
+
+Want to run this on your Android phone? See [ANDROID_SETUP.md](ANDROID_SETUP.md) for detailed instructions on:
+
+- Running via Termux (CLI)
+- Running via Streamlit web app (Recommended)
+- Running via Pydroid 3 IDE
+
+Quick start for Android:
+```bash
+# In Termux
+pkg install python
+pip install -r requirements.txt
+streamlit run streamlit_app.py --server.address=0.0.0.0
+# Then open http://localhost:8501 in your browser
+```
+
 ## Project Structure
 
 ```
 .
-├── main.py                 # Main entry point
+├── main.py                 # Main CLI entry point
+├── streamlit_app.py        # Web interface (mobile-friendly)
 ├── src/
 │   ├── __init__.py
 │   ├── ad_generator.py     # AI ad generation logic
@@ -96,7 +122,8 @@ python main.py --variations 3
 ├── requirements.txt        # Python dependencies
 ├── .env.example           # Example environment variables
 ├── .gitignore
-└── README.md
+├── README.md              # Main documentation
+└── ANDROID_SETUP.md       # Android setup instructions
 ```
 
 ## Configuration Options

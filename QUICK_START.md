@@ -37,6 +37,13 @@ PERFUME_DESCRIPTION=A luxurious blend of floral and woody notes
 
 ### 3. Run!
 
+**Option A: Web Interface (Recommended)**
+```bash
+streamlit run streamlit_app.py
+# Then open http://localhost:8501 in your browser
+```
+
+**Option B: Command Line**
 ```bash
 # Test without posting
 python main.py --no-post
@@ -44,6 +51,17 @@ python main.py --no-post
 # Post to Instagram
 python main.py
 ```
+
+**Option C: Android Phone**
+```bash
+# In Termux app:
+pkg install python
+pip install -r requirements.txt
+streamlit run streamlit_app.py --server.address=0.0.0.0
+# Then open http://localhost:8501 in your mobile browser
+```
+
+See [ANDROID_SETUP.md](ANDROID_SETUP.md) for detailed Android setup instructions.
 
 ## Common Commands
 
